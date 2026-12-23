@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      timeout: 1s
+      connect-timeout: 1s
+      repositories:
+        enabled: false
+
+courier-tracking:
+  stores-file: classpath:stores.json
+  store-radius-meters: 100
+  reentry-threshold: 1m
